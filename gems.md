@@ -390,3 +390,15 @@ If no optimizations can be safely applied at all, respond with:
 {"patches": [], "skipped": [...]}
 
 
+
+
+
+
+
+Performance Analyst — Converts raw Lighthouse JSON into a structured summary of Core Web Vitals, bundle sizes, and top optimization opportunities.
+Repo Analyst — Examines flagged source files and identifies concrete, file-level optimization opportunities tied to specific code patterns.
+Optimization Strategist — Produces a risk-tiered (low/medium/high) prioritized plan of specific optimizations to apply.
+Patch Generator — Generates the complete updated file content for each approved optimization while preserving visual appearance and logic.
+Critic — Reviews generated patches against original files to catch any unintended changes beyond the stated optimization.
+Performance Validator — Compares before/after Lighthouse metrics against regression thresholds and returns a PASS/WARN/REVERT verdict.
+Review Report Generator — Synthesizes all results into a human-readable report with causal explanations and a PR-ready summary.
